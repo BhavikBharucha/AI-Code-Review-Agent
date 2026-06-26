@@ -1,0 +1,1 @@
+LANGUAGE_MAP={'.py':'python','.js':'javascript','.php':'php'}
